@@ -1,0 +1,121 @@
+{
+  "body_segments": {
+    "problem_explanation_example": {
+      "name": "Problem → Explanation → Example",
+      "duration_seconds": 30,
+      "total_words": 150,
+      "structure": [
+        {
+          "segment": "problem",
+          "duration": 8,
+          "words": 40,
+          "purpose": "identify the issue",
+          "pattern": "{problem_statement} This affects {who_affected} because {why_matters}."
+        },
+        {
+          "segment": "explanation",
+          "duration": 12,
+          "words": 60,
+          "purpose": "explain how it works",
+          "pattern": "Here's what happens: {mechanism}. {deeper_insight} That's why {consequence}."
+        },
+        {
+          "segment": "example",
+          "duration": 10,
+          "words": 50,
+          "purpose": "illustrate with concrete case",
+          "pattern": "For example, {scenario}. Notice how {key_observation}. This shows {lesson}."
+        }
+      ],
+      "example": {
+        "topic": "Why betting companies win",
+        "problem": "Betting companies make money even when individual players win bets.",
+        "who_affected": "all gamblers",
+        "why_matters": "the deck is structurally stacked",
+        "mechanism": "they set odds based on volume, not individual outcomes",
+        "deeper_insight": "They're not predicting results; they're managing risk across thousands of bets.",
+        "consequence": "even losing players make them rich",
+        "scenario": "imagine 1,000 bets on a coin flip. 500 people bet heads, 500 tails. Company keeps 10% from both sides before paying out.",
+        "key_observation": "whether heads or tails wins, the company profits",
+        "lesson": "it's not about who's right; it's about the cut taken from the middle",
+        "full_segment": "Betting companies make money even when individual players win bets. This affects all gamblers because the deck is structurally stacked. Here's what happens: they set odds based on volume, not individual outcomes. They're not predicting results; they're managing risk across thousands of bets. That's why even losing players make them rich. For example, imagine 1,000 bets on a coin flip. 500 people bet heads, 500 tails. Company keeps 10% from both sides before paying out. Notice how whether heads or tails wins, the company profits. This shows it's not about who's right; it's about the cut taken from the middle."
+      },
+      "pacing": {
+        "pause_after_problem": 1,
+        "emphasis_during_explanation": "slow down key terms",
+        "pause_before_example": 1,
+        "emphasis_during_example": "highlight numbers and comparisons"
+      }
+    },
+    "comparison_contrast": {
+      "name": "Comparison/Contrast Segment",
+      "duration_seconds": 25,
+      "total_words": 125,
+      "structure": [
+        {
+          "segment": "belief",
+          "duration": 7,
+          "words": 35,
+          "pattern": "Most people think {common_belief}."
+        },
+        {
+          "segment": "reality",
+          "duration": 8,
+          "words": 40,
+          "pattern": "But actually, {reality}. Here's the difference: {key_differences}."
+        },
+        {
+          "segment": "impact",
+          "duration": 10,
+          "words": 50,
+          "pattern": "This matters because {consequence}. When you understand this, {empowerment}."
+        }
+      ],
+      "example": {
+        "common_belief": "money systems fail because they're poorly designed",
+        "reality": "they fail because they're perfectly designed to extract value",
+        "key_differences": "design vs accident, intentional vs unintentional, structure vs chaos",
+        "consequence": "you stop blaming luck and start seeing systems",
+        "empowerment": "you can predict and prepare for systemic failure"
+      }
+    },
+    "build_up": {
+      "name": "Build-Up Segment",
+      "duration_seconds": 20,
+      "total_words": 100,
+      "structure": [
+        {
+          "layer": 1,
+          "duration": 5,
+          "words": 25,
+          "pattern": "{foundation_fact}. Simple, right?"
+        },
+        {
+          "layer": 2,
+          "duration": 5,
+          "words": 25,
+          "pattern": "But add {complexity_1}, and things change."
+        },
+        {
+          "layer": 3,
+          "duration": 5,
+          "words": 25,
+          "pattern": "Now throw in {complexity_2}, and here's what happens: {outcome}."
+        },
+        {
+          "layer": 4,
+          "duration": 5,
+          "words": 25,
+          "pattern": "That's the real system. That's why {final_insight}."
+        }
+      ],
+      "example": {
+        "foundation_fact": "In a simple bet, 50/50 odds seem fair",
+        "complexity_1": "the house takes a cut from both sides",
+        "complexity_2": "multiply that across thousands of bets",
+        "outcome": "the house makes money regardless of outcome",
+        "final_insight": "structure beats luck every time"
+      }
+    }
+  }
+}

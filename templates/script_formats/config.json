@@ -1,0 +1,184 @@
+{
+  "script_format_config": {
+    "version": "1.0",
+    "description": "Swappable video script templates for YouTube content",
+    "created": "2025-01-19",
+    "templates_directory": "/templates/script_formats/",
+    "channels": {
+      "quiet_alpha": {
+        "channel_name": "Quiet Alpha",
+        "category": "educational_financial",
+        "default_hook": "bold_claim_hook",
+        "default_body": "problem_explanation_example",
+        "default_cta": "subscribe_cta",
+        "target_duration": 600,
+        "target_word_count": 400,
+        "tone": "analytical, calm, authoritative",
+        "emphasis_profile": "high_stakes_education"
+      },
+      "story_driven": {
+        "channel_name": "Story-Driven Channel",
+        "category": "narrative_content",
+        "default_hook": "story_hook",
+        "default_body": "comparison_contrast",
+        "default_cta": "action_cta",
+        "target_duration": 450,
+        "target_word_count": 350,
+        "tone": "personal, engaging, relatable",
+        "emphasis_profile": "emotional_narrative"
+      },
+      "controversy": {
+        "channel_name": "Truth Seeker",
+        "category": "controversial_content",
+        "default_hook": "contradiction_hook",
+        "default_body": "build_up",
+        "default_cta": "controversy_cta",
+        "target_duration": 540,
+        "target_word_count": 380,
+        "tone": "questioning, investigative, bold",
+        "emphasis_profile": "high_tension_reveal"
+      }
+    },
+    "script_structure": {
+      "total_segments": 3,
+      "segment_1": {
+        "name": "hook",
+        "duration_range": [5, 5],
+        "template_file": "hooks.json",
+        "purpose": "grab attention in first 5 seconds"
+      },
+      "segment_2": {
+        "name": "body",
+        "duration_range": [30, 50],
+        "template_file": "body_segments.json",
+        "purpose": "deliver main content and education"
+      },
+      "segment_3": {
+        "name": "cta",
+        "duration_range": [10, 15],
+        "template_file": "cta_endings.json",
+        "purpose": "call to action and retention"
+      }
+    },
+    "template_files": {
+      "hooks": {
+        "file": "hooks.json",
+        "contains": ["question_hook", "stat_hook", "story_hook", "bold_claim_hook", "contradiction_hook"],
+        "selection_key": "hook_selection_criteria"
+      },
+      "body_segments": {
+        "file": "body_segments.json",
+        "contains": ["problem_explanation_example", "comparison_contrast", "build_up"],
+        "selection_key": "body segments are context-dependent"
+      },
+      "cta_endings": {
+        "file": "cta_endings.json",
+        "contains": ["subscribe_cta", "question_cta", "action_cta", "controversy_cta", "software_cta"],
+        "selection_key": "cta_selection_criteria"
+      },
+      "emphasis_keywords": {
+        "file": "emphasis_keywords.json",
+        "contains": ["categories", "emphasis_techniques", "extraction_rules", "example_extraction"],
+        "selection_key": "keyword_extraction_algorithm"
+      }
+    },
+    "usage_example": {
+      "step_1_select_channel": "quiet_alpha",
+      "step_2_get_defaults": {
+        "hook": "bold_claim_hook from hooks.json",
+        "body": "problem_explanation_example from body_segments.json",
+        "cta": "subscribe_cta from cta_endings.json"
+      },
+      "step_3_customize": {
+        "topic": "Why betting companies win structurally",
+        "hook_variables": {
+          "claim": "Money systems fail by design, not by accident"
+        },
+        "body_variables": {
+          "problem_statement": "Betting companies make money even when individual players win",
+          "mechanism": "They set odds based on volume, not individual outcomes",
+          "scenario": "1000 bets, 500 heads, 500 tails, company keeps 10% cut"
+        },
+        "cta_variables": {
+          "key_takeaway": "Systems are designed to concentrate wealth",
+          "topic": "how money really works",
+          "teaser": "Why central banks control your life"
+        }
+      },
+      "step_4_extract_keywords": {
+        "hook_keywords": ["claim", "controversial", "secret"],
+        "body_keywords": ["mechanism", "structure", "data", "proof"],
+        "cta_keywords": ["subscribe", "don't miss", "next video"]
+      },
+      "step_5_apply_emphasis": {
+        "hook_technique": "pause_after on 'claim'",
+        "body_technique": "slower_pace on 'structure'",
+        "cta_technique": "volume_increase on 'subscribe'"
+      }
+    },
+    "customization_points": {
+      "swap_hook": "change default_hook to any value in hooks.json",
+      "swap_body": "change default_body to any value in body_segments.json",
+      "swap_cta": "change default_cta to any value in cta_endings.json",
+      "adjust_tone": "modify tone string for voice direction",
+      "adjust_duration": "modify target_duration and target_word_count",
+      "adjust_emphasis_profile": "select predefined emphasis profile or create custom"
+    },
+    "emphasis_profiles": {
+      "high_stakes_education": {
+        "description": "For serious, important information",
+        "keyword_density": "high",
+        "pause_frequency": "high",
+        "volume_changes": "moderate",
+        "emotional_weight": "high"
+      },
+      "emotional_narrative": {
+        "description": "For story-driven, personal content",
+        "keyword_density": "medium",
+        "pause_frequency": "medium",
+        "volume_changes": "high",
+        "emotional_weight": "high"
+      },
+      "high_tension_reveal": {
+        "description": "For controversial or surprising content",
+        "keyword_density": "high",
+        "pause_frequency": "very_high",
+        "volume_changes": "high",
+        "emotional_weight": "very_high"
+      },
+      "soft_engaging": {
+        "description": "For casual, fun content",
+        "keyword_density": "low",
+        "pause_frequency": "low",
+        "volume_changes": "low",
+        "emotional_weight": "low"
+      }
+    },
+    "quality_checklist": {
+      "hook": [
+        "First 5 seconds grab attention",
+        "Contains curiosity gap or intrigue",
+        "Leads naturally to body",
+        "Matches channel tone"
+      ],
+      "body": [
+        "Clear problem identification",
+        "Logical explanation flow",
+        "Concrete example or data",
+        "Matches target duration"
+      ],
+      "cta": [
+        "Clear call to action",
+        "Reinforces main message",
+        "Matches channel goals",
+        "Appropriate urgency level"
+      ],
+      "keywords": [
+        "3-7 keywords per segment",
+        "Evenly spaced throughout",
+        "Matched with emphasis technique",
+        "Aligned with channel tone"
+      ]
+    }
+  }
+}

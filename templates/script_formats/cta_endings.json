@@ -1,0 +1,180 @@
+{
+  "cta_endings": {
+    "subscribe_cta": {
+      "name": "Subscribe CTA",
+      "duration_seconds": 15,
+      "total_words": 75,
+      "structure": [
+        {
+          "element": "summary",
+          "duration": 5,
+          "words": 25,
+          "pattern": "So here's what we learned: {key_takeaway}. {reinforcement}."
+        },
+        {
+          "element": "call_to_action",
+          "duration": 7,
+          "words": 35,
+          "pattern": "If this changed how you think about {topic}, {action_verb} to see more. I break down {what_covered} every week."
+        },
+        {
+          "element": "hook_next",
+          "duration": 3,
+          "words": 15,
+          "pattern": "Next video: {teaser}. You won't want to miss it."
+        }
+      ],
+      "example": {
+        "key_takeaway": "money systems are designed to concentrate wealth",
+        "reinforcement": "It's not an accident; it's architecture.",
+        "topic": "how money really works",
+        "action_verb": "subscribe",
+        "what_covered": "how systems are built to win",
+        "teaser": "Why central banks actually control your entire life",
+        "full": "So here's what we learned: money systems are designed to concentrate wealth. It's not an accident; it's architecture. If this changed how you think about how money really works, subscribe to see more. I break down how systems are built to win every week. Next video: Why central banks actually control your entire life. You won't want to miss it."
+      },
+      "timing": {
+        "pause_before_summary": 1,
+        "pause_after_summary": 0.5,
+        "emphasis_keywords": ["subscribe", "don't miss"],
+        "pause_before_teaser": 0.5
+      }
+    },
+    "question_cta": {
+      "name": "Question CTA",
+      "duration_seconds": 12,
+      "total_words": 60,
+      "structure": [
+        {
+          "element": "reflection",
+          "duration": 4,
+          "words": 20,
+          "pattern": "Now that you understand {concept}, {new_perspective}?"
+        },
+        {
+          "element": "call_to_action",
+          "duration": 5,
+          "words": 25,
+          "pattern": "Comment below with your thoughts. And if you want to explore {related_topic}, {action}."
+        },
+        {
+          "element": "closing",
+          "duration": 3,
+          "words": 15,
+          "pattern": "Thanks for watching. See you in the next one."
+        }
+      ],
+      "example": {
+        "concept": "betting companies profit through structure",
+        "new_perspective": "do you see it differently now",
+        "related_topic": "how other systems are rigged",
+        "action": "subscribe for more breakdowns",
+        "full": "Now that you understand betting companies profit through structure, do you see it differently now? Comment below with your thoughts. And if you want to explore how other systems are rigged, subscribe for more breakdowns. Thanks for watching. See you in the next one."
+      }
+    },
+    "action_cta": {
+      "name": "Action CTA",
+      "duration_seconds": 12,
+      "total_words": 60,
+      "structure": [
+        {
+          "element": "empowerment",
+          "duration": 4,
+          "words": 20,
+          "pattern": "You now understand {knowledge}. That means you can {capability}."
+        },
+        {
+          "element": "next_step",
+          "duration": 5,
+          "words": 25,
+          "pattern": "{action_suggestion}. To learn how, {call_to_action}."
+        },
+        {
+          "element": "urgency",
+          "duration": 3,
+          "words": 15,
+          "pattern": "Don't wait. Start understanding {topic} today."
+        }
+      ],
+      "example": {
+        "knowledge": "how betting systems extract value",
+        "capability": "spot these patterns in any system",
+        "action_suggestion": "Start questioning what you accept as 'normal'",
+        "call_to_action": "subscribe to my channel for frameworks",
+        "topic": "how the world really works",
+        "full": "You now understand how betting systems extract value. That means you can spot these patterns in any system. Start questioning what you accept as 'normal'. To learn how, subscribe to my channel for frameworks. Don't wait. Start understanding how the world really works today."
+      }
+    },
+    "controversy_cta": {
+      "name": "Controversy CTA",
+      "duration_seconds": 15,
+      "total_words": 75,
+      "structure": [
+        {
+          "element": "acknowledgment",
+          "duration": 4,
+          "words": 20,
+          "pattern": "I know this isn't what {authority} tells you. {validation}."
+        },
+        {
+          "element": "evidence_pointer",
+          "duration": 5,
+          "words": 25,
+          "pattern": "But look at {evidence}. {interpretation}."
+        },
+        {
+          "element": "community_cta",
+          "duration": 6,
+          "words": 30,
+          "pattern": "Comment if you see it too. Subscribe if you want more {theme}. We're building a community of people who question the narrative."
+        }
+      ],
+      "example": {
+        "authority": "Wall Street",
+        "validation": "They have every reason to hide this.",
+        "evidence": "the data—house always wins",
+        "interpretation": "That's not luck. That's design.",
+        "theme": "truth over comfort",
+        "full": "I know this isn't what Wall Street tells you. They have every reason to hide this. But look at the data—house always wins. That's not luck. That's design. Comment if you see it too. Subscribe if you want more truth over comfort. We're building a community of people who question the narrative."
+      }
+    },
+    "software_cta": {
+      "name": "Soft Reminder CTA",
+      "duration_seconds": 10,
+      "total_words": 50,
+      "structure": [
+        {
+          "element": "appreciation",
+          "duration": 3,
+          "words": 15,
+          "pattern": "Thanks for watching this far. {appreciation_reason}."
+        },
+        {
+          "element": "gentle_cta",
+          "duration": 4,
+          "words": 20,
+          "pattern": "If you found this valuable, {action} would mean a lot."
+        },
+        {
+          "element": "sign_off",
+          "duration": 3,
+          "words": 15,
+          "pattern": "{sign_off_phrase}. Until next time."
+        }
+      ],
+      "example": {
+        "appreciation_reason": "Your attention is valuable to me.",
+        "action": "hitting that subscribe button",
+        "sign_off_phrase": "Stay curious",
+        "full": "Thanks for watching this far. Your attention is valuable to me. If you found this valuable, hitting that subscribe button would mean a lot. Stay curious. Until next time."
+      }
+    }
+  },
+  "cta_selection_criteria": {
+    "subscribe_cta": "strong educational content, want to build audience",
+    "question_cta": "want engagement and comments, community building",
+    "action_cta": "when you want viewers to take immediate action",
+    "controversy_cta": "contrarian content, questioning narrative",
+    "software_cta": "when you don't want to be too pushy"
+  }
+}

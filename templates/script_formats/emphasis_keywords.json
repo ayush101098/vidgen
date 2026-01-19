@@ -1,0 +1,127 @@
+{
+  "emphasis_keywords": {
+    "categories": {
+      "hooks": {
+        "question_hook": ["question", "intriguing fact", "reveal", "curiosity", "mystery"],
+        "stat_hook": ["statistic", "percentage", "shocking", "surprising fact", "data"],
+        "story_hook": ["character", "relatable", "narrative", "conflict", "resolution"],
+        "bold_claim_hook": ["controversial", "claim", "secret", "insider knowledge", "truth"],
+        "contradiction_hook": ["misconception", "belief", "reality", "contrast", "truth vs lie"]
+      },
+      "body_segments": {
+        "problem": ["issue", "problem", "affects", "consequence", "challenge"],
+        "explanation": ["mechanism", "how", "process", "structure", "design", "architecture"],
+        "example": ["imagine", "for instance", "notice", "observe", "pattern", "proof"],
+        "numbers": ["percentage", "count", "ratio", "comparison", "scale"],
+        "causation": ["because", "causes", "results in", "leads to", "effect"]
+      },
+      "emotional": {
+        "urgency": ["now", "today", "immediately", "don't wait", "critical"],
+        "empowerment": ["you can", "capable", "understand", "realize", "see", "control"],
+        "fear": ["danger", "risk", "exposed", "vulnerable", "threatened"],
+        "hope": ["possible", "solution", "opportunity", "future", "change"],
+        "frustration": ["unfair", "rigged", "broken", "wrong", "betrayed"]
+      },
+      "cta_specific": {
+        "subscribe": ["subscribe", "channel", "more content", "don't miss"],
+        "comment": ["comment", "thoughts", "opinion", "share", "discuss"],
+        "action": ["do", "start", "begin", "try", "apply"],
+        "share": ["share", "tell", "spread", "community", "join"]
+      }
+    },
+    "emphasis_techniques": {
+      "pause": {
+        "duration": 1,
+        "before_keyword": true,
+        "after_keyword": true,
+        "emotional_weight": "high"
+      },
+      "repetition": {
+        "repeat_count": 2,
+        "pattern": "keyword ... [explanation] ... keyword",
+        "emotional_weight": "medium"
+      },
+      "contrast": {
+        "pattern": "NOT [false] ... BUT [true keyword]",
+        "emotional_weight": "high"
+      },
+      "volume_change": {
+        "increase_volume": true,
+        "slower_pace": true,
+        "emotional_weight": "high"
+      },
+      "silence": {
+        "duration": 0.5,
+        "before_reveal": true,
+        "emotional_weight": "high"
+      }
+    },
+    "extraction_rules": {
+      "priority_order": [
+        "controversial claims",
+        "numbers/stats",
+        "action verbs",
+        "emotional triggers",
+        "calls to action"
+      ],
+      "minimum_keywords_per_segment": 3,
+      "maximum_keywords_per_segment": 7,
+      "keyword_spacing": "one every 15-20 words",
+      "peak_emphasis_points": [
+        "hook opening",
+        "problem revelation",
+        "key data point",
+        "turning point",
+        "cta moment"
+      ]
+    },
+    "example_extraction": {
+      "script": "You've been told the house wins because it cheats. But the truth is it wins through mathematical structure. Here's why it matters: when you understand systems, you can predict their failure. Subscribe to learn more frameworks.",
+      "extracted_keywords": {
+        "misconception": "house wins because it cheats",
+        "reality": "wins through mathematical structure",
+        "importance": "why it matters",
+        "empowerment": "understand systems",
+        "capability": "predict their failure",
+        "cta": "subscribe"
+      },
+      "emphasis_plan": [
+        {
+          "keyword": "house wins because it cheats",
+          "technique": "pause_after",
+          "note": "let false belief sink in"
+        },
+        {
+          "keyword": "mathematical structure",
+          "technique": "slower_pace",
+          "note": "emphasize this is design, not accident"
+        },
+        {
+          "keyword": "understand systems",
+          "technique": "volume_increase",
+          "note": "empowerment moment"
+        },
+        {
+          "keyword": "predict their failure",
+          "technique": "pause_after",
+          "note": "let capability sink in"
+        },
+        {
+          "keyword": "subscribe",
+          "technique": "direct_call",
+          "note": "clear action"
+        }
+      ]
+    },
+    "keyword_extraction_algorithm": {
+      "step_1": "identify all claims and facts",
+      "step_2": "mark emotional/action words",
+      "step_3": "find contrasts and reveals",
+      "step_4": "locate numbers and metrics",
+      "step_5": "extract calls to action",
+      "step_6": "prioritize by emotional weight",
+      "step_7": "assign emphasis techniques",
+      "step_8": "verify spacing (no clustering)"
+    }
+  }
+}

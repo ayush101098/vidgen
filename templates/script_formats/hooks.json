@@ -1,0 +1,122 @@
+{
+  "hooks": {
+    "question_hook": {
+      "name": "Question Hook",
+      "duration_seconds": 5,
+      "pattern": "question -> intrigue -> transition",
+      "template": "{question} {pause} Most people get this wrong. {transition}",
+      "examples": [
+        {
+          "category": "financial",
+          "question": "Did you know betting companies make money even when you win?",
+          "pause": "[1 second silence]",
+          "transition": "Let me show you how.",
+          "full": "Did you know betting companies make money even when you win? [1 second silence] Most people get this wrong. Let me show you how."
+        },
+        {
+          "category": "technology",
+          "question": "What if I told you AI isn't actually intelligent?",
+          "pause": "[1 second silence]",
+          "transition": "Here's what's really happening.",
+          "full": "What if I told you AI isn't actually intelligent? [1 second silence] Most people get this wrong. Here's what's really happening."
+        }
+      ],
+      "variables": {
+        "question": "engaging opening question",
+        "pause": "silence duration for emphasis",
+        "transition": "bridge to main content"
+      },
+      "emphasis_keywords": ["question", "intriguing fact", "reveal"]
+    },
+    "stat_hook": {
+      "name": "Statistic Hook",
+      "duration_seconds": 5,
+      "pattern": "shocking_stat -> context -> hook",
+      "template": "{percentage}% of people {do_action}. {context} {hook}",
+      "examples": [
+        {
+          "category": "financial",
+          "percentage": "97",
+          "do_action": "lose money at casinos",
+          "context": "But here's the thing—the system is designed that way.",
+          "hook": "And once you see it, you can't unsee it.",
+          "full": "97% of people lose money at casinos. But here's the thing—the system is designed that way. And once you see it, you can't unsee it."
+        }
+      ],
+      "variables": {
+        "percentage": "statistical number",
+        "do_action": "action verb phrase",
+        "context": "contextual explanation",
+        "hook": "intrigue statement"
+      },
+      "emphasis_keywords": ["statistic", "shocking", "percentage", "surprising fact"]
+    },
+    "story_hook": {
+      "name": "Story Hook",
+      "duration_seconds": 5,
+      "pattern": "character -> situation -> hook",
+      "template": "{character} thought they knew how {topic} worked. {situation} {revelation}",
+      "examples": [
+        {
+          "category": "financial",
+          "character": "John, a casual gambler,",
+          "topic": "betting systems worked",
+          "situation": "Then he lost everything.",
+          "revelation": "Because he didn't understand the real structure.",
+          "full": "John, a casual gambler, thought he knew how betting systems worked. Then he lost everything. Because he didn't understand the real structure."
+        }
+      ],
+      "variables": {
+        "character": "relatable person",
+        "topic": "subject matter",
+        "situation": "conflict point",
+        "revelation": "intrigue element"
+      },
+      "emphasis_keywords": ["character", "relatable", "conflict", "revelation"]
+    },
+    "bold_claim_hook": {
+      "name": "Bold Claim Hook",
+      "duration_seconds": 5,
+      "pattern": "claim -> evidence_tease -> transition",
+      "template": "I'm going to tell you something most people will never understand. {claim} Stay with me.",
+      "examples": [
+        {
+          "category": "financial",
+          "claim": "Money systems fail by design, not by accident.",
+          "full": "I'm going to tell you something most people will never understand. Money systems fail by design, not by accident. Stay with me."
+        }
+      ],
+      "variables": {
+        "claim": "bold, controversial statement"
+      },
+      "emphasis_keywords": ["claim", "controversial", "controversial idea", "secret"]
+    },
+    "contradiction_hook": {
+      "name": "Contradiction Hook",
+      "duration_seconds": 5,
+      "pattern": "belief -> reality -> intrigue",
+      "template": "You've been told {false_belief}. But the truth is {reality}. Here's why it matters.",
+      "examples": [
+        {
+          "category": "financial",
+          "false_belief": "the house wins because it cheats",
+          "reality": "it wins through mathematical structure",
+          "full": "You've been told the house wins because it cheats. But the truth is it wins through mathematical structure. Here's why it matters."
+        }
+      ],
+      "variables": {
+        "false_belief": "common misconception",
+        "reality": "true fact",
+        "why_matters": "impact statement"
+      },
+      "emphasis_keywords": ["misconception", "truth", "belief", "reality", "contrast"]
+    }
+  },
+  "hook_selection_criteria": {
+    "question_hook": "when you need maximum engagement and curiosity",
+    "stat_hook": "when you have compelling data or percentages",
+    "story_hook": "when you can relate to audience through narrative",
+    "bold_claim_hook": "when you have contrarian or surprising information",
+    "contradiction_hook": "when debunking myths or correcting misunderstandings"
+  }
+}
